@@ -1,0 +1,2 @@
+Welcome to the Morse-Code-Encoder-Decoder wiki!
+This project was originally from [https://www.geeksforgeeks.org/morse-code-translator-python/](https://www.geeksforgeeks.org/morse-code-translator-python/). Changes were made and now it functions much better than the original
